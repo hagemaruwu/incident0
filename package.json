@@ -6,20 +6,21 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "benchmark": "node scripts/benchmark.mjs"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/hagemaruwu/incident0.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Aditya Raj",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/hagemaruwu/incident0/issues"
   },
   "homepage": "https://github.com/hagemaruwu/incident0#readme",
-  "description": "",
+  "description": "SRE Telemetry, Deduplication & Root-Cause Correlation Engine built on PostgreSQL 16 + pgvector",
   "dependencies": {
     "dotenv": "^18.0.9",
     "next": "^16.4.3",
